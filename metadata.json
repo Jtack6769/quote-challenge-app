@@ -1,0 +1,6 @@
+{
+  "name": "Quote Challenge",
+  "description": "Identify iconic one-line quotes from movies, daytime TV, sitcoms, and cartoons within 60 seconds. Race to 100–500 points solo or head-to-head.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

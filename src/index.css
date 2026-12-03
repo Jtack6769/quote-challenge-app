@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #0a090d;
+    color: #f5f2eb;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-nums {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes spotlightSway {
+  0%,
+  100% {
+    transform: translate3d(-2%, 0, 0) rotate(-3deg);
+    opacity: 0.34;
+  }
+  50% {
+    transform: translate3d(2%, 0, 0) rotate(3deg);
+    opacity: 0.46;
+  }
+}
+
+.animate-spotlight-left {
+  animation: spotlightSway 14s ease-in-out infinite;
+}
+
+.animate-spotlight-right {
+  animation: spotlightSway 18s ease-in-out infinite reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-spotlight-left,
+  .animate-spotlight-right {
+    animation: none;
+  }
+}
