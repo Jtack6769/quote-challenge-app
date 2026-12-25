@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Volume2, VolumeX, Trophy, PlusCircle, Award, Calendar, User, Users } from 'lucide-react';
 import {
   CategoryFilter,
@@ -61,6 +61,7 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
 }) => {
   const playableCount = filterQuotesByCategory(allQuotes, config.categoryFilter).length;
   const todayDaily = getDailyCompletion(getTodayKey());
+  const [iconFailed, setIconFailed] = useState(false);
 
   const handleDifficultyChange = (diff: Difficulty) => {
     onChangeConfig({
@@ -69,11 +70,30 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
     });
   };
 
+  const renderIconPicture = (sizeClass: string) =>
+    iconFailed ? (
+      <svg viewBox="0 0 64 64" className={`${sizeClass} shrink-0 rounded-xl border border-[#D4A843]/45 bg-[#141218]`} aria-hidden="true">
+        <rect x="4" y="4" width="56" height="56" rx="10" fill="#141218" stroke="#D4A843" strokeWidth="2" />
+        <circle cx="32" cy="28" r="13" fill="#E11D48" fillOpacity="0.25" stroke="#E5B84B" strokeWidth="1.8" />
+        <path d="M32 18 L34.5 24.5 L41.5 24.5 L36 28.5 L38 35.5 L32 31.5 L26 35.5 L28 28.5 L22.5 24.5 L29.5 24.5 Z" fill="#F5D77F" />
+        <line x1="16" y1="48" x2="48" y2="48" stroke="#D4A843" strokeWidth="1.5" />
+      </svg>
+    ) : (
+      <img
+        src="/src/assets/images/quote_challenge_icon_1796288582465.jpg"
+        alt="Quote Challenge theater spotlight emblem"
+        referrerPolicy="no-referrer"
+        onError={() => setIconFailed(true)}
+        className={`${sizeClass} shrink-0 rounded-xl border border-[#D4A843]/50 object-cover shadow-[0_0_20px_rgba(229,184,75,0.18)]`}
+      />
+    );
+
   return (
     <div className="relative z-10 flex min-h-screen w-full flex-col justify-between px-6 py-6 md:px-12 md:py-8">
       {/* Top minimal utility strip (no website navbar, strictly game tools) */}
       <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4">
         <div className="flex items-center gap-3 text-xs tracking-wide text-[#B8B0A0]">
+          {renderIconPicture('h-9 w-9')}
           <span>{allQuotes.length} Playable Quotes</span>
           <span aria-hidden="true">·</span>
           <span>{customCount} Custom</span>
@@ -121,11 +141,12 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
       <main className="mx-auto my-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 py-6 lg:grid-cols-12 lg:gap-12">
         {/* Left Hero Column: Marquee Title Lockup + Ticket Doors */}
         <section className="flex flex-col justify-center lg:col-span-7">
-          {/* Bespoke inline SVG Title Lockup */}
-          <div className="mb-5">
+          {/* Bespoke inline SVG Title Lockup + Emblem Icon Picture */}
+          <div className="mb-5 flex items-center gap-4">
+            {renderIconPicture('h-24 w-24 sm:h-28 sm:w-28')}
             <svg
               viewBox="0 0 620 148"
-              className="w-full max-w-xl"
+              className="w-full max-w-lg"
               role="img"
               aria-label="Quote Challenge"
             >
