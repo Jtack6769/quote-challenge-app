@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths: ['jtack-docs/**', '.github/workflows/build-jtack-docs.yml']
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -26,3 +28,11 @@ jobs:
         with:
           name: jtack-docs-apk
           path: jtack-docs/app/build/outputs/apk/debug/*.apk
+      - name: Publish APK as a release for phone download
+        working-directory: .
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp jtack-docs/app/build/outputs/apk/debug/*.apk jtack-docs.apk
+          gh release delete jtack-docs-latest --yes --cleanup-tag || true
+          gh release create jtack-docs-latest jtack-docs.apk --title "jtack-docs app (latest)" --notes "Tap jtack-docs.apk to download and install on Android." --target "$GITHUB_SHA"
