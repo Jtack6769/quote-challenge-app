@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">jtack-docs</string>
+    <string name="app_author">by: Qc Challenger</string>
+
+    <!-- Navigation -->
+    <string name="nav_docs">Docs</string>
+    <string name="nav_reference">Reference</string>
+    <string name="nav_saved">Saved</string>
+
+    <!-- Home / Explore -->
+    <string name="home_eyebrow">BY: QC CHALLENGER</string>
+    <string name="home_hero_title">jtack-docs, built for focus.</string>
+    <string name="home_hero_subtitle">Curated guides, annotated code, and instant references available offline.</string>
+    <string name="search_placeholder">Search guides, topics, code…</string>
+    <string name="clear_search">Clear search</string>
+    <string name="continue_reading">Continue reading</string>
+    <string name="featured_guides">Core guides</string>
+    <string name="all_guides">All documentation</string>
+    <string name="no_results_title">No matching docs</string>
+    <string name="no_results_subtitle">Try a shorter keyword like Flow, Compose, HTTP, or rebase.</string>
+    <string name="recent_searches">Recent searches</string>
+    <string name="clear_all">Clear</string>
+    <string name="open_settings">Open settings</string>
+    <string name="open_search">Search documentation</string>
+    <string name="back_cd">Navigate back</string>
+    <string name="bookmark_add">Save bookmark</string>
+    <string name="bookmark_remove">Remove bookmark</string>
+    <string name="read_time_fmt">%1$d min read</string>
+    <string name="updated_fmt">Updated %1$s</string>
+    <string name="progress_fmt">%1$d%% read</string>
+    <string name="doc_count_fmt">%1$d guides</string>
+
+    <!-- Reader -->
+    <string name="reader_toc">Contents</string>
+    <string name="reader_copy">Copy</string>
+    <string name="reader_copied">Copied</string>
+    <string name="reader_copied_snackbar">Code copied to clipboard</string>
+    <string name="reader_mark_read">Mark complete</string>
+    <string name="reader_completed">Completed</string>
+    <string name="reader_share">Share guide</string>
+    <string name="reader_font_size">Reader text size</string>
+    <string name="reader_previous">Previous</string>
+    <string name="reader_next">Next guide</string>
+    <string name="reader_on_this_page">On this page</string>
+    <string name="reader_doc_not_found">Document not found</string>
+    <string name="reader_doc_not_found_body">This guide could not be loaded. Return to the library to browse available docs.</string>
+
+    <!-- Reference -->
+    <string name="ref_title">Quick Reference</string>
+    <string name="ref_subtitle">Fast lookups for HTTP codes, Git commands, Compose modifiers, and Coroutines.</string>
+    <string name="ref_search_placeholder">Filter commands, codes, APIs…</string>
+    <string name="ref_copied_snackbar">Copied %1$s</string>
+    <string name="ref_empty_title">No matches found</string>
+    <string name="ref_empty_subtitle">Try another term or switch reference sections.</string>
+
+    <!-- Saved -->
+    <string name="saved_title">Saved Library</string>
+    <string name="saved_subtitle">Bookmarks and reading progress stored on this device.</string>
+    <string name="saved_tab_bookmarks">Bookmarks</string>
+    <string name="saved_tab_completed">Completed</string>
+    <string name="saved_empty_bookmarks_title">No saved guides yet</string>
+    <string name="saved_empty_bookmarks_body">Tap the bookmark icon on any guide to keep it pinned here for quick offline access.</string>
+    <string name="saved_empty_completed_title">Nothing completed yet</string>
+    <string name="saved_empty_completed_body">Mark guides complete as you finish them to track your engineering handbook progress.</string>
+    <string name="saved_progress_label">Handbook progress</string>
+    <string name="saved_progress_count_fmt">%1$d of %2$d completed</string>
+    <string name="browse_docs">Browse docs</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Appearance &amp; Reader</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_text_scale">Article text size</string>
+    <string name="settings_scale_compact">Compact</string>
+    <string name="settings_scale_default">Default</string>
+    <string name="settings_scale_large">Large</string>
+    <string name="settings_line_numbers">Show line numbers</string>
+    <string name="settings_line_numbers_desc">Display gutter numbers beside code blocks</string>
+    <string name="settings_dynamic_color">Dynamic colors</string>
+    <string name="settings_dynamic_color_desc">Match wallpaper palette on Android 12+</string>
+    <string name="settings_reset_history">Reset reading progress</string>
+    <string name="settings_reset_history_desc">Clear completed flags and recent searches</string>
+    <string name="settings_reset_done">Reading progress cleared</string>
+    <string name="settings_version">jtack-docs v1.0 • by: Qc Challenger</string>
+</resources>

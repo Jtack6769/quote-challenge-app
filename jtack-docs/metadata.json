@@ -1,0 +1,6 @@
+{
+  "name": "jtack-docs",
+  "description": "jtack-docs by: Qc Challenger — Offline-first technical documentation reader, code snippet library, and quick developer reference.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
