@@ -80,7 +80,7 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
       </svg>
     ) : (
       <img
-        src="/src/assets/images/quote_challenge_icon_1796288582465.jpg"
+        src={`${import.meta.env.BASE_URL}src/assets/images/quote_challenge_icon_1796288582465.jpg`}
         alt="Quote Challenge theater spotlight emblem"
         referrerPolicy="no-referrer"
         onError={() => setIconFailed(true)}
