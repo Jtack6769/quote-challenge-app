@@ -2006,5 +2006,859 @@
     ],
     "year": "2002",
     "difficulty": "Showstopper"
+  },
+  {
+    "id": "tvq-001",
+    "quote": "You have a very large head. I don't know why I married you.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Boy Meets World",
+    "character": "Eric",
+    "year": "1993",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-002",
+    "quote": "Gee, mom, I'm looking around the room trying to see if anyone asked your opinion. I don't see anyone. Is anyone? No?",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Boy Meets World",
+    "character": "Cory",
+    "year": "1993",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-003",
+    "quote": "Don't say ain't, your mother will faint. Just because you're in the army, you don't have to talk like a sailor.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Boy Meets World",
+    "character": "Mr. Feeny",
+    "characterAliases": [
+      "Mr."
+    ],
+    "year": "1993",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-004",
+    "quote": "Anyways, I can't wait for this interview to be over, so I can put more baby powder on.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Everybody Hates Chris",
+    "character": "Greg",
+    "year": "2005",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-005",
+    "quote": "Teach this baby the difference between the knockoffs and the real thing. For instance, \"Gucci\" does not have an \"H\" in it.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Everybody Hates Chris",
+    "character": "Risky",
+    "year": "2005",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-006",
+    "quote": "Everyone sounds like Meryl Streep with a gun to their head.",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Breaking Bad",
+    "character": "Mike Ehrmantraut",
+    "characterAliases": [
+      "Mike"
+    ],
+    "year": "2008",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-007",
+    "quote": "They're minerals, Marie! Jesus!",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Breaking Bad",
+    "character": "Hank Schrader",
+    "characterAliases": [
+      "Hank"
+    ],
+    "year": "2008",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-008",
+    "quote": "All I can do is wait... for the cancer to come back.",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Breaking Bad",
+    "character": "Skyler White",
+    "characterAliases": [
+      "Skyler"
+    ],
+    "year": "2008",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-009",
+    "quote": "Well, I'll have to go stop production on The Ocean Walker.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Arrested Development",
+    "character": "Maeby",
+    "year": "2003",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-010",
+    "quote": "I'm not gonna lie to you, Michael. This is great news for HOOP.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Arrested Development",
+    "character": "Lindsay",
+    "year": "2003",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-011",
+    "quote": "And John Beard actually said I was one of the more popular predators, so whatever gets your name and weight out there.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Arrested Development",
+    "character": "Tobias",
+    "year": "2003",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-012",
+    "quote": "I'm not the guy gives you a hug when you're scared. I'm the guy that wins when you need it the most.",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Suits",
+    "character": "Harvey Specter",
+    "characterAliases": [
+      "Harvey"
+    ],
+    "year": "2011",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-013",
+    "quote": "When I first met you, you were a screw up.",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Suits",
+    "character": "Jessica Pearson",
+    "characterAliases": [
+      "Jessica"
+    ],
+    "year": "2011",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-014",
+    "quote": "Another radiant morning! Morning, dad. Do I drive to work today or just hail a passing gondola?!",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Frasier",
+    "character": "Frasier",
+    "year": "1993",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-015",
+    "quote": "We're losing one. Code red.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Frasier",
+    "character": "Bebe",
+    "year": "1993",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-016",
+    "quote": "Will you look at this crowd? It's like a Who's Who of the creme de la creme of the upper crust!",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Frasier",
+    "character": "Niles",
+    "year": "1993",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-017",
+    "quote": "Okay, Rockefeller, it's lotion time. Cut your nails.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Malcolm in the Middle",
+    "character": "Ida",
+    "year": "2000",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-018",
+    "quote": "What's the matter? Never seen an 80-pound rabbit before?",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Malcolm in the Middle",
+    "character": "Reese",
+    "year": "2000",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-019",
+    "quote": "Reese, stop it. You're going to give yourself leprosy!",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Malcolm in the Middle",
+    "character": "Lois",
+    "year": "2000",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-020",
+    "quote": "All right, I'm gonna watch SportsCenter and let you hang out with your kids. It's your day.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Middle",
+    "character": "Mike",
+    "year": "2009",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-021",
+    "quote": "Endless and boring? Well, I guess the reviews are in.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Middle",
+    "character": "Brick",
+    "year": "2009",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-022",
+    "quote": "Oh, come on. This is the picture you have of me? I look so happy. You got to get a newer picture.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Middle",
+    "character": "Frankie",
+    "year": "2009",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-023",
+    "quote": "I can't even imagine what he's going through, doing all this parenting alone. I mean, without Jill, I couldn't have had the kids.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Home Improvement",
+    "character": "Tim",
+    "year": "1991",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-024",
+    "quote": "You're right, I tipped him off. I mean, what kind of mother am I? I had to go and fix him a decent breakfast.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Home Improvement",
+    "character": "Jill",
+    "year": "1991",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-025",
+    "quote": "Whoa, Tim! I feel an icy blast moving up my hindquarters. Best go in and do a little bit of waterproofing.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Home Improvement",
+    "character": "Wilson",
+    "year": "1991",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-026",
+    "quote": "Hey, pet him if you want to, Frasier, but you don't know where he's been.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Cheers",
+    "character": "Cliff",
+    "year": "1982",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-027",
+    "quote": "Robin, you are so good. What are we really waiting for, a limo?",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Cheers",
+    "character": "Rebecca",
+    "year": "1982",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-028",
+    "quote": "I love sailing. After seeing Ordinary People, I've been trying to get my kids interested in it.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Cheers",
+    "character": "Carla",
+    "year": "1982",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-029",
+    "quote": "Get your affairs in order because from now on, I'm the man. Now leave me with my robot.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Goldbergs",
+    "character": "Adam",
+    "year": "2013",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-030",
+    "quote": "I'm not mad, I'm just disappointed.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Goldbergs",
+    "character": "Beverly",
+    "year": "2013",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-031",
+    "quote": "My son's gonna be in the Olympics. The Olympics!",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Goldbergs",
+    "character": "Murray",
+    "year": "2013",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-032",
+    "quote": "This is our wedding day. From now on, everyone gets along. And if I hear one more word, no grandchildren! That's right.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Friends",
+    "character": "Ross",
+    "year": "1994",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-033",
+    "quote": "Listen, it's kind of an emergency. Although I guess you'd know that, or we'd be in the predicament room.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Friends",
+    "character": "Chandler",
+    "year": "1994",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-034",
+    "quote": "Just wait till we tell Will that Jennifer Hayes was crying at his funeral.",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Stranger Things",
+    "character": "Dustin Henderson",
+    "characterAliases": [
+      "Dustin"
+    ],
+    "year": "2016",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-035",
+    "quote": "They're criminals. We simply make them pay for their crimes.",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Stranger Things",
+    "character": "Kali Prasad",
+    "characterAliases": [
+      "Kali"
+    ],
+    "year": "2016",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-036",
+    "quote": "Mom! Just get-off-the-phone! How many times?",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Stranger Things",
+    "character": "Mike Wheeler",
+    "characterAliases": [
+      "Mike"
+    ],
+    "year": "2016",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-037",
+    "quote": "Also, can you bring back Power Rangers? I don't know what it is you do, but you seem important enough to get that done.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Parks and Recreation",
+    "character": "Andy",
+    "year": "2009",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-038",
+    "quote": "Oh, that was amazing! Someone needs to stop me before I accidentally say this is the best month of my life. Thank you, everyone.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Parks and Recreation",
+    "character": "Leslie Knope",
+    "characterAliases": [
+      "Leslie"
+    ],
+    "year": "2009",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-039",
+    "quote": "Ben, it has been an honor watching you work today. It's been like watching Leonardo work. Da Vinci or DiCaprio. You're that good.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Parks and Recreation",
+    "character": "Chris",
+    "year": "2009",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-040",
+    "quote": "The line between what we're doing and being creepy is so thin.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "New Girl",
+    "character": "Reagan",
+    "year": "2011",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-041",
+    "quote": "Hey, man, you watch Homeland? No? I'm in the first season, second episode. Don't spoil anything.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "New Girl",
+    "character": "Winston",
+    "year": "2011",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-042",
+    "quote": "Well... it's 4:00 a.m. It's official. I'm missing my first day as principal. Got a fresh toilet for you guys. Ration them.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "New Girl",
+    "character": "Jess",
+    "year": "2011",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-043",
+    "quote": "Well, I don't know how the real Santa's gonna slide down this thing, but he will.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "3rd Rock from the Sun",
+    "character": "Harry",
+    "year": "1996",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-044",
+    "quote": "You know, I did some modeling in my day. 'Course, I had a very bad experience, though. The runway stopped and I didn't.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "3rd Rock from the Sun",
+    "character": "Mrs. Dubcek",
+    "characterAliases": [
+      "Mrs."
+    ],
+    "year": "1996",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-045",
+    "quote": "I guess I could kiss heaven goodbye because it got to be a sin to look this good.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Fresh Prince of Bel-Air",
+    "character": "Will",
+    "year": "1990",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-046",
+    "quote": "I just know that one day Thelma and Louise will make it to the other side of the canyon.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Fresh Prince of Bel-Air",
+    "character": "Hilary",
+    "year": "1990",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-047",
+    "quote": "My mom was engaged to two pizza delivery guys. Can that count? 'Cause I am really thirsty.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Schitt's Creek",
+    "character": "Twyla",
+    "year": "2015",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-048",
+    "quote": "My very soul has been kidnapped, there's no ransom, no one's coming to save me!",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Schitt's Creek",
+    "character": "Moira",
+    "year": "2015",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-049",
+    "quote": "Did you know Richard Gere's middle name is Tiffany?",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Schitt's Creek",
+    "character": "David",
+    "year": "2015",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-050",
+    "quote": "Breakfast. Get it while it's room-temperature and nutrient-free.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Gilmore Girls",
+    "character": "Lorelai",
+    "year": "2000",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-051",
+    "quote": "Well, now we're both ousted leaders. Welcome to club Nixon.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Gilmore Girls",
+    "character": "Paris",
+    "year": "2000",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-052",
+    "quote": "He's worse than my mother at the Glory of Easter T-shirt stand.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Gilmore Girls",
+    "character": "Lane",
+    "year": "2000",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-053",
+    "quote": "Never seen Chidi like that. He was... chillaxing, which is a word I just invented, combing Chidi and relaxing.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Good Place",
+    "character": "Michael",
+    "year": "2016",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-054",
+    "quote": "Shotgun. Whatever they're talking about, if there's a shotgun, I call shotgun.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Good Place",
+    "character": "Jason",
+    "year": "2016",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-055",
+    "quote": "Sweetie, you should know by now you're not a man who can lift things.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Everybody Loves Raymond",
+    "character": "Marie",
+    "year": "1996",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-056",
+    "quote": "Look, we'll go in, you'll meet Art Shamsky and the rest of the Mets. On the ride home, we'll get you a Happy Meal.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Everybody Loves Raymond",
+    "character": "Ray",
+    "year": "1996",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-057",
+    "quote": "I'm not going to a matchmaker. That's like giving up. It's the man version of getting a cat.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "How I Met Your Mother",
+    "character": "Ted",
+    "year": "2005",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-058",
+    "quote": "Marshall, I'm going to get you an early wedding present. Don't get married.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "How I Met Your Mother",
+    "character": "Barney",
+    "year": "2005",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-059",
+    "quote": "I still think we should have won as Sonny and Cher. Maybe if I had worn that red dress. Ha, if I could turn back time.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "How I Met Your Mother",
+    "character": "Marshall",
+    "year": "2005",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-060",
+    "quote": "Opening with puff pastries? That's a bold play. They're saying, it's only gonna get better from here? Good luck.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Office",
+    "character": "Kevin",
+    "year": "2005",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-061",
+    "quote": "I got Stanley tickets to see Lewis Black for his birthday. Might not have been the best idea.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Office",
+    "character": "Jim",
+    "year": "2005",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-062",
+    "quote": "Planking is one of those things where, eh, you either get it or you don't. And I don't. But I am so excited to be a part of it.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Office",
+    "character": "Erin",
+    "year": "2005",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-063",
+    "quote": "Baby, you know why I love the Bahamas? They got brothers on the money, check it. Don't that look like Uncle Dottie?",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Scrubs",
+    "character": "Turk",
+    "year": "2001",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-064",
+    "quote": "Okay, so I tried to get some x-rays back from the lab tech by making a kissy face, and he asked me if I had palsy.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Scrubs",
+    "character": "Elliot",
+    "year": "2001",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-065",
+    "quote": "Why would Julie just take off like that? I'll bet you my body intimidated her. That's it. I am selling that Bowflex on Craigslist.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Scrubs",
+    "character": "J.D.",
+    "year": "2001",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-066",
+    "quote": "You know, they say ostrich has less fat, but you eat more of it.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Seinfeld",
+    "character": "George",
+    "year": "1989",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-067",
+    "quote": "What could possess anyone to throw a party? I mean, to have a bunch of strangers treat your house like a hotel room.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Seinfeld",
+    "character": "Jerry",
+    "year": "1989",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-068",
+    "quote": "Their wee beekeeper costumes are so cracker.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Derry Girls",
+    "character": "Orla",
+    "year": "2018",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-069",
+    "quote": "I support gays, even though I myself am not actually gay.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Derry Girls",
+    "character": "James",
+    "year": "2018",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-070",
+    "quote": "People don't have power over us. We give it to them.",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Lucifer",
+    "character": "Lucifer Morningstar",
+    "characterAliases": [
+      "Lucifer"
+    ],
+    "year": "2016",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-071",
+    "quote": "I got paid as a bounty hunter. Hunting humans is a job! Who knew?",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Lucifer",
+    "character": "Mazikeen Smith",
+    "characterAliases": [
+      "Mazikeen"
+    ],
+    "year": "2016",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-072",
+    "quote": "My life imploded because of you. My marriage, my Job, my snacks. I know you ate my pudding. It was labelled!",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Lucifer",
+    "character": "Dan Espinoza",
+    "characterAliases": [
+      "Dan"
+    ],
+    "year": "2016",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-073",
+    "quote": "Natalie, don't eat the food. I just saw one of the models back there throwing up.",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Monk",
+    "character": "Adrian Monk",
+    "characterAliases": [
+      "Adrian"
+    ],
+    "year": "2002",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-074",
+    "quote": "This whole city's laid out on a grid. That's a good thing. He likes grids.",
+    "category": "Television",
+    "subCategory": "Drama & Sci-Fi",
+    "show": "Monk",
+    "character": "Captain Stottlemeyer",
+    "characterAliases": [
+      "Captain"
+    ],
+    "year": "2002",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-075",
+    "quote": "Trust me, this house is gonna sell at Thorpe speed.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Modern Family",
+    "character": "Gil Thorpe",
+    "characterAliases": [
+      "Gil"
+    ],
+    "year": "2009",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-076",
+    "quote": "I don't see any ponchos, which means either the kids don't wear them or the ones who do wear them disappear.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Modern Family",
+    "character": "Jay",
+    "year": "2009",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-077",
+    "quote": "Uh-oh. Either I mixed the Elvis list with the wedding list, or everyone in Max's family appeared on The Ed Sullivan Show.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "The Golden Girls",
+    "character": "Rose",
+    "year": "1985",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-078",
+    "quote": "Wuntchtime is over. Boom! Did it. Had it both ways. No regrets.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Brooklyn Nine-Nine",
+    "character": "Captain Holt",
+    "characterAliases": [
+      "Captain"
+    ],
+    "year": "2013",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-079",
+    "quote": "Maybe it's just old person gunk. You know how old people always have that gunk on them.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Brooklyn Nine-Nine",
+    "character": "Rosa",
+    "year": "2013",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "tvq-080",
+    "quote": "I am terrible with kids. I haven't listened to rap music in three years. I don't know the lingo. You have to do this.",
+    "category": "Television",
+    "subCategory": "Sitcoms",
+    "show": "Brooklyn Nine-Nine",
+    "character": "Amy",
+    "year": "2013",
+    "difficulty": "Medium"
   }
 ]
