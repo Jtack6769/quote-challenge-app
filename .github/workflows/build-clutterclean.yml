@@ -29,6 +29,7 @@ jobs:
           name: clutterclean-apk
           path: clutterclean/app/build/outputs/apk/debug/*.apk
       - name: Publish APK as a release for phone download
+        if: github.ref == 'refs/heads/main'
         working-directory: .
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
