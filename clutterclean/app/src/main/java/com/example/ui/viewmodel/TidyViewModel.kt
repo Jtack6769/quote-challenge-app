@@ -127,7 +127,10 @@ class TidyViewModel(application: Application) : AndroidViewModel(application) {
                 }
             }
 
-            val displayName = FormatUtils.readableFolderName(treeUri)
+            // Use the folder's real name (allowed for folders the user picked), else a cleaned-up fallback
+            val displayName = runCatching {
+                androidx.documentfile.provider.DocumentFile.fromTreeUri(app, treeUri)?.name
+            }.getOrNull()?.takeIf { it.isNotBlank() } ?: FormatUtils.readableFolderName(treeUri)
             localRepo.upsertFolder(
                 WatchedFolderEntity(
                     treeUriString = treeUri.toString(),

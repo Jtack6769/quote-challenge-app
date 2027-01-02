@@ -66,6 +66,8 @@ object FormatUtils {
         val cleaned = last.substringAfter(':', last)
             .trim('/')
             .ifBlank { "Phone Folder" }
+        // Cloud/encoded providers give unreadable ids; show something friendly instead
+        if (cleaned.contains("encoded=") || cleaned.contains(";")) return "Picked Folder"
         return cleaned
     }
 }
