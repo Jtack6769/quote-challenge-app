@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">TidySweep</string>
+    <string name="nav_tidy">Tidy</string>
+    <string name="nav_photos">Photos</string>
+    <string name="nav_organize">Docs &amp; Bin</string>
+    <string name="nav_schedule">Schedule</string>
+
+    <string name="action_tidy_now">Tidy Now</string>
+    <string name="action_add_folder">Add Folder</string>
+    <string name="action_quick_photo_check">Check Photos</string>
+    <string name="action_scanning">Sweeping…</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_ignore">Ignore</string>
+    <string name="action_straighten_docs">Straighten Docs</string>
+    <string name="action_gather_unique">Gather Unique</string>
+    <string name="action_open_system_storage">Open Phone Storage &amp; Trash</string>
+    <string name="action_empty_overdue">Clear Overdue</string>
+    <string name="action_empty_bin">Empty Bin</string>
+    <string name="action_remove">Remove</string>
+
+    <string name="hero_subtitle">Gather unique photos, clear copies, sort docs, and keep trash from piling up.</string>
+    <string name="privacy_badge">100% On-Device · No Uploads · Zero Broad Permissions</string>
+
+    <string name="notification_channel_name">Sweep Summaries</string>
+    <string name="notification_channel_desc">Alerts when a nightly or charging TidySweep check finishes.</string>
+    <string name="notification_title_findings">TidySweep finished checking</string>
+    <string name="notification_title_clean">Everything looks tidy</string>
+
+    <string name="empty_folders_title">Choose folders to watch</string>
+    <string name="empty_folders_desc">Pick DCIM, Pictures, Downloads, or Documents. TidySweep stays strictly inside the folders you choose and works completely offline.</string>
+    <string name="empty_duplicates_title">No duplicate extras found</string>
+    <string name="empty_duplicates_desc">All pictures across your watched folders look unique and clean right now.</string>
+    <string name="empty_photos_title">No pictures gathered yet</string>
+    <string name="empty_photos_desc">Add a photo folder and tap Tidy Now, or use Check Photos for a quick one-off duplicate check.</string>
+    <string name="empty_docs_title">No loose documents</string>
+    <string name="empty_docs_desc">Documents, PDFs, spreadsheets, and archives inside your watched folders will appear here ready to organize.</string>
+    <string name="empty_bin_title">Your bin is clear</string>
+    <string name="empty_bin_desc">No stale trash or leftover items sitting around.</string>
+
+    <string name="cd_hero_banner">Illustration of neatly organized photos and documents</string>
+    <string name="cd_all_clean">Illustration of a tidy folder with a photo and document</string>
+    <string name="cd_add_folder">Add a folder to scan</string>
+    <string name="cd_remove_folder">Stop watching folder</string>
+    <string name="cd_photo_thumbnail">Photo thumbnail</string>
+    <string name="cd_duplicate_keep">Marked as original to keep</string>
+    <string name="cd_duplicate_extra">Marked as extra copy</string>
+    <string name="cd_settings_schedule">Schedule settings</string>
+    <string name="cd_privacy_shield">On-device privacy indicator</string>
+    <string name="cd_clear_search">Clear filter</string>
+    <string name="cd_quick_photo_check">Pick photos for a quick duplicate check</string>
+    <string name="cd_folder_icon">Watched folder</string>
+    <string name="cd_trash_item">Trash bin item</string>
+    <string name="cd_doc_category">Document category</string>
+</resources>

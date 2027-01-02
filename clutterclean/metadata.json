@@ -1,0 +1,6 @@
+{
+  "name": "TidySweep",
+  "description": "Lightweight offline organizer that gathers unique photos across folders, finds duplicate copies, straightens loose documents, and keeps your trash bin clear on your schedule.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
